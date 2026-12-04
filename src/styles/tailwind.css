@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+
+/* Dark mode follows the data-theme attribute set by useTheme, not the OS media query. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/*
+ * Exposes the tokens in tokens.css to Tailwind as named utilities:
+ * bg-surface, text-fg-muted, border-line, rounded-card, font-sans ...
+ * `inline` keeps utilities pointing at the live CSS variables so dark mode
+ * switches without regenerating classes.
+ */
+@theme inline {
+  --font-sans: var(--font-family-sans);
+  --font-mono: var(--font-family-mono);
+
+  --spacing: var(--space-unit);
+
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-control: var(--r-control);
+  --radius-card: var(--r-card);
+  --radius-panel: var(--r-panel);
+  --radius-pill: var(--r-pill);
+
+  --shadow-pop: var(--elev-pop);
+  --shadow-menu: var(--elev-menu);
+
+  --ease-out: var(--motion-ease);
+
+  --animate-page-in: page-in var(--duration-base) var(--motion-ease) both;
+  --animate-pop-in: pop-in var(--duration-fast) var(--motion-ease) both;
+  --animate-shimmer: skeleton-shimmer 1.2s linear infinite;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-hover: var(--hover);
+  --color-active: var(--active);
+  --color-pressed: var(--pressed);
+  --color-popover: var(--popover);
+  --color-overlay: var(--overlay);
+
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-on-solid: var(--on-solid);
+
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --color-ink: var(--ink);
+  --color-ink-fg: var(--ink-fg);
+  --color-ink-hover: var(--ink-hover);
+
+  --color-accent: var(--accent);
+  --color-accent-solid: var(--accent-solid);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-success: var(--success);
+  --color-success-solid: var(--success-solid);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-line: var(--warning-line);
+  --color-danger: var(--danger);
+  --color-danger-solid: var(--danger-solid);
+  --color-danger-solid-hover: var(--danger-solid-hover);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-line: var(--danger-line);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
+  --color-neutral-soft: var(--neutral-soft);
+
+  --color-chip: var(--chip);
+  --color-star: var(--star);
+  --color-skeleton-from: var(--skeleton-from);
+  --color-skeleton-to: var(--skeleton-to);
+
+  --color-heat-0: var(--heat-0);
+  --color-heat-1: var(--heat-1);
+  --color-heat-2: var(--heat-2);
+  --color-heat-3: var(--heat-3);
+  --color-heat-4: var(--heat-4);
+}

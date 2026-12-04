@@ -1,0 +1,157 @@
+/*
+ * Design tokens: the single source of truth for colour, type, radius, spacing,
+ * elevation and motion. Values come from the Kylar Studio design file.
+ * Components never contain a literal value; Tailwind utilities map to these
+ * names in tailwind.css. Dark mode is a second set of values, not new components.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-family-sans: 'Roboto', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --font-size-base: 0.875rem;
+  --line-height-base: 1.25rem;
+
+  /* Spacing: 4px base unit; Tailwind scale multiplies this */
+  --space-unit: 0.25rem;
+
+  /* Radius */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-control: 12px;
+  --r-card: 16px;
+  --r-panel: 20px;
+  --r-pill: 999px;
+
+  /* Layout */
+  --topbar-height: 72px;
+  --topbar-height-mobile: 64px;
+  --sidebar-width: 232px;
+  --tabbar-height: 64px;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Surfaces */
+  --canvas: #fcfcfb;
+  --surface: #ffffff;
+  --surface-muted: #f6f6f4;
+  --hover: #f3f3f1;
+  --active: #ededea;
+  --pressed: #e9e9e6;
+  --popover: #ffffff;
+  --overlay: rgba(20, 20, 20, 0.5);
+
+  /* Text */
+  --fg: #141414;
+  --fg-muted: #62625d;
+  --on-solid: #ffffff;
+
+  /* Lines */
+  --line: #e7e7e4;
+  --line-strong: #85857f;
+
+  /* Ink (primary action) */
+  --ink: #0b0b0b;
+  --ink-fg: #ffffff;
+  --ink-hover: #2a2a2a;
+
+  /* Accent (links, focus, selection) */
+  --accent: #0969da;
+  --accent-solid: #0969da;
+  --accent-soft: #ddf4ff;
+
+  /* Status tones: text, solid, soft background, border */
+  --success: #176f2c;
+  --success-solid: #1f883d;
+  --success-soft: #dafbe1;
+  --warning: #7d4e00;
+  --warning-soft: #fff8c5;
+  --warning-line: #d4a72c;
+  --danger: #c4202b;
+  --danger-solid: #cf222e;
+  --danger-solid-hover: #a40e26;
+  --danger-soft: #ffebe9;
+  --danger-line: #ff8182;
+  --violet: #7a45d6;
+  --violet-soft: #fbefff;
+  --neutral-soft: #f0f0ee;
+
+  /* Misc */
+  --chip: rgba(20, 20, 20, 0.06);
+  --star: #bf8700;
+  --skeleton-from: #efefec;
+  --skeleton-to: #f7f7f5;
+
+  /* Activity heatmap (violet ramp) */
+  --heat-0: #efedf3;
+  --heat-1: #e0d4fa;
+  --heat-2: #b79af0;
+  --heat-3: #8a5fe0;
+  --heat-4: #5a2bb8;
+
+  /* Elevation (menus, dialogs, toasts only) */
+  --elev-pop: 0 8px 30px rgba(20, 20, 20, 0.08);
+  --elev-menu: 0 0 0 0.5px rgba(20, 20, 20, 0.08), 0 12px 40px rgba(20, 20, 20, 0.22);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --canvas: #0d1117;
+  --surface: #161b22;
+  --surface-muted: #0d1117;
+  --hover: #1c2128;
+  --active: #262c36;
+  --pressed: #262c36;
+  --popover: #1c2128;
+  --overlay: rgba(1, 4, 9, 0.7);
+
+  --fg: #e6edf3;
+  --fg-muted: #9198a1;
+
+  --line: #30363d;
+  --line-strong: #6e7681;
+
+  --ink: #e6edf3;
+  --ink-fg: #0d1117;
+  --ink-hover: #c9d1d9;
+
+  --accent: #4493f8;
+  --accent-solid: #1f6feb;
+  --accent-soft: #12294d;
+
+  --success: #3fb950;
+  --success-solid: #238636;
+  --success-soft: #0f2f1a;
+  --warning: #e3b341;
+  --warning-soft: #3b2a05;
+  --warning-line: #9e6a03;
+  --danger: #ff7b72;
+  --danger-solid: #da3633;
+  --danger-solid-hover: #b62324;
+  --danger-soft: #3b1219;
+  --danger-line: #8e2b30;
+  --violet: #bc8cff;
+  --violet-soft: #2b1a4a;
+  --neutral-soft: #21262d;
+
+  --chip: rgba(110, 118, 129, 0.4);
+  --star: #e3b341;
+  --skeleton-from: #21262d;
+  --skeleton-to: #30363d;
+
+  --heat-0: #21262d;
+  --heat-1: #3a2c63;
+  --heat-2: #5b40a3;
+  --heat-3: #8a63e0;
+  --heat-4: #c4a5ff;
+
+  --elev-pop: 0 8px 30px rgba(1, 4, 9, 0.6);
+  --elev-menu: 0 0 0 0.5px rgba(255, 255, 255, 0.1), 0 14px 44px rgba(0, 0, 0, 0.6);
+}
